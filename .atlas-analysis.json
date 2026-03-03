@@ -1,0 +1,122 @@
+{
+  "projectType": "saas",
+  "projectName": "Concordia",
+  "projectDescription": "A community platform for social repair, connecting people through services, places, and shared resources.",
+  "theme": "almond",
+  "primaryColor": "#6B4FA3",
+  "lightColor": "#9C7FD4",
+  "darkColor": "#4A3670",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "introduction",
+              "getting-started",
+              "features"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/places-directory",
+              "features/blog-system",
+              "features/services-marketplace",
+              "features/organizations",
+              "features/bookings",
+              "features/reviews"
+            ]
+          },
+          {
+            "group": "User Guides",
+            "pages": [
+              "guides/user-roles",
+              "guides/authentication",
+              "guides/internationalization",
+              "guides/moderation"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Architecture",
+            "pages": [
+              "development/architecture",
+              "development/tech-stack",
+              "development/project-structure"
+            ]
+          },
+          {
+            "group": "Database",
+            "pages": [
+              "development/database/schema",
+              "development/database/migrations",
+              "development/database/relationships"
+            ]
+          },
+          {
+            "group": "API",
+            "pages": [
+              "development/api/overview",
+              "development/api/authentication",
+              "development/api/blog",
+              "development/api/services",
+              "development/api/organizations"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Deployment",
+        "groups": [
+          {
+            "group": "Setup",
+            "pages": [
+              "deployment/installation",
+              "deployment/configuration",
+              "deployment/environment-variables"
+            ]
+          },
+          {
+            "group": "Production",
+            "pages": [
+              "deployment/database-setup",
+              "deployment/smtp-configuration",
+              "deployment/hosting"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Multi-language support (French, English, Arabic, Spanish)",
+    "Authentication with Better Auth (email, OAuth, organizations)",
+    "Blog CMS with authors, categories, and comments",
+    "Services marketplace with bookings and reviews",
+    "Places and organizations directory",
+    "Admin moderation and audit logging",
+    "Email notifications via SMTP",
+    "PostgreSQL database with Drizzle ORM"
+  ],
+  "publicApiSurface": [
+    "POST /api/admin/blog/articles - Create blog article",
+    "GET /api/admin/blog/articles - List blog articles",
+    "POST /api/admin/blog/authors - Create blog author",
+    "POST /api/admin/blog/categories - Create blog category",
+    "POST /api/admin/blog/comments - Manage blog comments",
+    "POST /api/admin/services/services - Create service listing",
+    "GET /api/admin/services/bookings - Manage bookings",
+    "POST /api/admin/services/availability - Set availability",
+    "POST /api/admin/organizations - Create organization",
+    "GET /api/admin/organizations/members - Manage organization members",
+    "POST /api/admin/moderate - Moderate content",
+    "POST /api/admin/roles - Manage user roles"
+  ]
+}
