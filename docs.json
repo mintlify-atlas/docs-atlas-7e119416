@@ -77,9 +77,12 @@
             "pages": [
               "development/api/overview",
               "development/api/authentication",
+              "development/api/profile",
               "development/api/blog",
               "development/api/services",
-              "development/api/organizations"
+              "development/api/organizations",
+              "development/api/users",
+              "development/api/public-bookings"
             ]
           }
         ]

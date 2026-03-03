@@ -277,11 +277,33 @@ await db.insert(auditLog).values({
 
 ---
 
+## API Endpoints by Category
+
+### Authentication & Users
+- **[Authentication API](/development/api/authentication)** - Login, registration, email verification, password reset
+- **[Profile API](/development/api/profile)** - User profile management (GET, PATCH)
+- **[Users API](/development/api/users)** - Admin user management, roles, bans, sessions
+
+### Content Management
+- **[Blog API](/development/api/blog)** - Articles, authors, categories, comments, media
+
+### Services & Bookings
+- **[Services API](/development/api/services)** - Service listings, categories, availability, bookings (admin)
+- **[Public Bookings API](/development/api/public-bookings)** - Customer-facing booking creation
+
+### Organizations
+- **[Organizations API](/development/api/organizations)** - Organization CRUD, members, invitations, profiles
+
+---
+
 ## Next Steps
 
 <CardGroup cols={2}>
   <Card title="Authentication API" icon="key" href="/development/api/authentication">
     Login, register, and session management
+  </Card>
+  <Card title="Profile API" icon="user-circle" href="/development/api/profile">
+    User profile CRUD operations
   </Card>
   <Card title="Blog API" icon="newspaper" href="/development/api/blog">
     Manage articles, authors, and categories
@@ -291,5 +313,8 @@ await db.insert(auditLog).values({
   </Card>
   <Card title="Organizations API" icon="building" href="/development/api/organizations">
     Organization and member management
+  </Card>
+  <Card title="Users API" icon="users" href="/development/api/users">
+    Admin user management and moderation
   </Card>
 </CardGroup>
